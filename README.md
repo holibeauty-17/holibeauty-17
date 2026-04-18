@@ -1,3 +1,10 @@
+<div align="center" style="width:100%;">
+<img src="https://drive.google.com/uc?export=view&id=17dNKWu-A51RBw1FICiQiM1gUz2uzWs92" 
+style="width:100%; max-width:1100px; border-radius:18px; box-shadow:0 10px 25px rgba(0,0,0,0.4);" alt="Sanyam PatelBanner" />
+</div>
+
+# 💻 Tech Skills:
+ ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) !![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ! ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) !
 ## Hi there 👋
 
 <!--
